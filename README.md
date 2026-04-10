@@ -6,9 +6,7 @@ Custom configurations for [Claude Code](https://docs.anthropic.com/en/docs/claud
 
 A custom status line that shows useful session info at a glance.
 
-```
-xfit360 (main) | $4.50 | ↑13K ↓30K 1000K | ▓░░░░░░░░░░░ 8% | 5h:5% | 7d:26%     31m | 0ac6b99d-9a63 | Opus 4.6 (1M context)
-```
+![Status Line Preview](statusline-preview.png)
 
 ### What it shows
 
